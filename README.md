@@ -23,6 +23,7 @@ I started with basic model calls and gradually moved on to prompt templates, str
 
 ## Project structure
 
+```text
 Phitron/
 │
 ├── Langchain/
@@ -72,7 +73,7 @@ Phitron/
 ├── template.json
 ├── .gitignore
 └── README.md
-
+```
 
 ## Examples
 
