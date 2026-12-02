@@ -23,17 +23,56 @@ I started with basic model calls and gradually moved on to prompt templates, str
 
 ## Project structure
 
-```text
-Langchain/
-├── Chain/                # Sequential, parallel, and conditional chains
-├── Message/              # Chat messages, chatbots, and conversation history
-├── Structured_Output/    # TypedDict and Pydantic examples
-├── chat_model/           # Language model integrations
-├── output_parser/        # Parsing model responses
-└── prompts/              # Prompt templates and Streamlit examples
-```
+Phitron/
+│
+├── Langchain/
+│   │
+│   ├── chat_model/
+│   │   ├── chatgroq.py
+│   │   ├── gemini_demo.py
+│   │   ├── hugging_face_demo.py
+│   │   └── streamlit_demo.py
+│   │
+│   ├── Message/
+│   │   ├── simple_chatbot.py
+│   │   ├── chatbot_with_ui.py
+│   │   └── final_chatbot.py
+│   │
+│   ├── prompts/
+│   │   ├── static_ui.py
+│   │   ├── dynamic_ui.py
+│   │   ├── modern_version.py
+│   │   └── template.json
+│   │
+│   ├── Structured_Output/
+│   │   ├── typeddict_demo_2.py
+│   │   ├── pydantic_demo.py
+│   │   └── pydantic_demo_2.py
+│   │
+│   ├── output_parser/
+│   │   ├── stroutputparser.py
+│   │   ├── jsonoutputparser.py
+│   │   ├── structured_output_parser.py
+│   │   └── Pydantic_output_parser.py
+│   │
+│   ├── Chain/
+│   │   ├── without_chain.py
+│   │   ├── Sequential_chain.py
+│   │   ├── prallel_chain.py
+│   │   ├── parallel_chain_2.py
+│   │   ├── conditional_chain.py
+│   │   ├── conditional_chain_2.py
+│   │   └── test.py
+│   │
+│   ├── llm_model.py
+│   └── LLM_Course
+│
+├── lambda_function.ipynb
+├── requirements.txt
+├── template.json
+├── .gitignore
+└── README.md
 
-Other files include standalone Python exercises, notebooks and a `requirements.txt` file.
 
 ## Examples
 
