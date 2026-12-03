@@ -16,3 +16,6 @@ venv/
 
 # System files
 .DS_Store
+
+# Local vector database
+Langchain/RAG/chroma_db/
