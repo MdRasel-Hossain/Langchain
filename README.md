@@ -92,7 +92,7 @@ I worked with sequential chains to pass the result of one step into another, par
 - **Development:** VS Code, Jupyter Notebook, Git, GitHub
 
 
-Retrieval-Augmented Generation (RAG)
+# Retrieval-Augmented Generation (RAG)
 
 As part of my Generative AI learning journey, I developed a Research Paper Q&A Chatbot using LangChain, ChromaDB, Hugging Face Embeddings, Groq, and Streamlit. The main goal of this project was to understand how an AI system can use information from external documents to answer questions. Instead of relying only on the LLM's existing knowledge, the application searches for relevant information in a research paper and uses it to generate meaningful answers.
 
