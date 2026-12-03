@@ -92,3 +92,26 @@ I worked with sequential chains to pass the result of one step into another, par
 - **Development:** VS Code, Jupyter Notebook, Git, GitHub
 
 
+Retrieval-Augmented Generation (RAG)
+
+As part of my Generative AI learning journey, I developed a Research Paper Q&A Chatbot using LangChain, ChromaDB, Hugging Face Embeddings, Groq, and Streamlit. The main goal of this project was to understand how an AI system can use information from external documents to answer questions. Instead of relying only on the LLM's existing knowledge, the application searches for relevant information in a research paper and uses it to generate meaningful answers.
+
+Key Features
+
+PDF Processing: Extracts text from a research paper using PyPDFLoader.
+
+Text Chunking: Divides large documents into smaller sections using RecursiveCharacterTextSplitter.
+
+Text Embeddings: Converts document chunks into numerical vectors using the Hugging Face all-MiniLM-L6-v2 model.
+
+Vector Database: Stores document embeddings in ChromaDB for efficient similarity search.
+
+Document Retrieval: Finds relevant information based on the user's questions using LangChain retrievers.
+
+AI-Powered Responses: Uses a Groq-hosted LLM to generate answers based on the retrieved document content.
+
+Interactive Chatbot: Provides a simple Streamlit interface where users can ask questions, view previous messages, and explore the retrieved source pages.
+
+Technologies Used
+
+Python | LangChain | ChromaDB | Hugging Face | Groq | Streamlit
